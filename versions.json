@@ -1,0 +1,7 @@
+{
+  "tools": [
+    { "id": "KamiPita", "version": "4.1.3", "url": "" },
+    { "id": "AFKPoseChanger", "version": "1.0.8", "url": "" },
+    { "id": "ExMenuOrganizer2", "version": "2.4.0", "url": "" }
+  ]
+}
